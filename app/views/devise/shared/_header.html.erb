@@ -13,12 +13,12 @@
     class:"logout" %>
       </li>
     <% else %>
-    <% unless current_page?(new_user_registration_path) %>
+    <% unless controller_name == "registrations" && ["new", "create"].include?(action_name) %>
       <li>
         <%= link_to "新規登録", new_user_registration_path, class:"signed_up" %>
      </li>
      <% end %>
-     <% unless current_page?(new_user_session_path) %>
+     <% unless request.path == new_user_session_path %>
       <li>
         <%= link_to "ログイン", new_user_session_path, class:"login"%>
         </li>
