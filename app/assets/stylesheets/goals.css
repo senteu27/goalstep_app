@@ -428,6 +428,28 @@
   background-color: rgba(255, 255, 255, 0.3);
 }
 
+#error_explanation {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+#error_explanation ul {
+  display: block !important;
+  width: 100%;
+  padding-left: 25px;
+  margin: 0;
+}
+
+#error_explanation li {
+  display: list-item !important;
+  width: auto;
+  margin-bottom: 8px;
+  white-space: normal;
+  overflow-wrap: break-word;
+  word-break: normal;
+  writing-mode: horizontal-tb;
+}
+
 /* チャット内容 */
 #chat-content {
   display: flex;
