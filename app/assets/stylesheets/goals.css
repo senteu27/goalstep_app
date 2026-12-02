@@ -64,8 +64,8 @@
         list-style: none;
       }
 
-.alert,
-.notice {
+.delete_alert,
+.delete_notice {
   width: 90%;
   max-width: 500px;
   padding: 14px 18px;
@@ -82,7 +82,7 @@
 
 .notice {
   color: #315B43;
-  font-size: 35px;
+  font-size: 20px;
   background-color: #E8F3EC;
   border: 1px solid #C9DFD0;
 }
