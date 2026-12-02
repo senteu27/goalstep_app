@@ -1,6 +1,6 @@
 <%= render "devise/shared/header" %>
 
-<% if flash[:alert] %>
+<% if flash[:alert] == "条件は1つ以上必要なため、削除できません。"%>
   <p class="delete_alert"><%= flash[:alert] %></p>
 <% end %>
 
