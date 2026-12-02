@@ -50,7 +50,7 @@ end
 
   def goal_params
     params.require(:goal).permit(:name, :deadline,
-    min_goals_attributes: [:name, :deadline,:check,:importance, :id])
+    min_goals_attributes: [:name, :deadline,:check,:importance, :id, :destroy])
   end
 
   def check_user_goal

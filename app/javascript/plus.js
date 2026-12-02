@@ -16,6 +16,7 @@ document.addEventListener("turbo:load", () => {
 
     const row = document.createElement("div");
     row.classList.add("condition-row");
+    row.dataset.persisted = "false";
 
     const stars = Array.from({ length: 5 }, (_, index) => {
       const level = 5 - index;
@@ -68,8 +69,13 @@ document.addEventListener("turbo:load", () => {
   });
 
   removeButton.addEventListener("click", () => {
-    if (conditions.children.length > 1) {
-      conditions.lastElementChild.remove();
+  const lastCondition = conditions.lastElementChild;
+
+  if (
+    conditions.children.length > 1 &&
+    lastCondition.dataset.persisted === "false"
+  ) {
+    lastCondition.remove();
     }
   });
 });

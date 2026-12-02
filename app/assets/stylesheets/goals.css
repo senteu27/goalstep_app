@@ -64,6 +64,28 @@
         list-style: none;
       }
 
+.alert,
+.notice {
+  width: 90%;
+  max-width: 500px;
+  padding: 14px 18px;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+.alert {
+  color: #713333;
+  font-size: 20px;
+  background-color: #FCECEC;
+  border: 1px solid #EBCACA;
+}
+
+.notice {
+  color: #315B43;
+  font-size: 35px;
+  background-color: #E8F3EC;
+  border: 1px solid #C9DFD0;
+}
 
       .signed_up,.login,.logout{
         background-color: #286047;
@@ -318,10 +340,31 @@
 }
 
 .edit_goal:hover{
-   background-color: #1e4a37;
+  background-color: #1e4a37;
   transform: translateY(-2px);
 }
 
+.min_goal_delete_button{
+  bottom: 20px;
+  right: 20px;
+  background-color: #286047;
+  color: white;
+  padding: 14px 28px;
+  border: none;
+  margin: 15px 0;
+  border-radius: 999px;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: 0.2s;
+  display: inline;
+}
+
+.min_goal_delete_button:hover{
+  background-color: #1e4a37;
+  transform: translateY(-2px);
+}
 
 .errors{
   color: red; line-height: 1.6;

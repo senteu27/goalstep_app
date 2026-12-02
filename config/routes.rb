@@ -4,7 +4,7 @@ Rails.application.routes.draw do
 
    root "goals#index"
    resources :goals
-   resources :min_goals, only: [:update]
+   resources :min_goals, only: [:update, :destroy]
 
     post "ai_chats", to: "ai_chats#create"
 end
