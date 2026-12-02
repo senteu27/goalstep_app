@@ -66,6 +66,10 @@
 
 .delete_alert,
 .delete_notice {
+  color: #713333;
+  font-size: 20px;
+  background-color: #FCECEC;
+  border: 1px solid #EBCACA;
   width: 90%;
   max-width: 500px;
   padding: 14px 18px;
@@ -73,12 +77,6 @@
   box-sizing: border-box;
 }
 
-.alert {
-  color: #713333;
-  font-size: 20px;
-  background-color: #FCECEC;
-  border: 1px solid #EBCACA;
-}
 
 .notice {
   color: #315B43;
