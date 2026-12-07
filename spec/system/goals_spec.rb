@@ -8,6 +8,22 @@ RSpec.describe '目標作成', type: :system do
   end
 
   context "目標作成出来る時" do
+    it "AI相談ボタンを押すとチャット画面が開く" do
+      @user.save!
+
+      visit new_user_session_path
+      fill_in "メールアドレス", with: @user.email
+      fill_in "パスワード", with: @user.password
+      click_button "ログイン"
+
+      visit new_goal_path
+
+      expect(page).to have_button("AIに相談する")
+
+      click_button "AIに相談する"
+
+      expect(page).to have_selector("#ai-chat", visible: true)
+    end
     it "ログインし必要な情報を記入し作成ボタンを押すと目標を作れる" do
       @user.save!
       visit new_user_session_path
