@@ -5,7 +5,7 @@ class User < ApplicationRecord
          :recoverable, :rememberable, :validatable
 
 
-         has_many :goals
+         has_many :goals, dependent: :destroy
          has_many :chat_messages, dependent: :destroy
 
          with_options presence: true do
