@@ -1,36 +1,75 @@
-## usersテーブル
+# アプリケーション名
 
-|column            |type  |options    |
-|nickname          |string|null: false|
-|email             |string|null: false|
-|encrypted_password|string|null: false|
+goalstep_app
 
-## associations
+# アプリケーション概要
 
-has_many :goals
+達成したい目標を掲げて、その目標を達成するために必要な行動をまとめることができるアプリです。<br>
 
-# goalsテーブル
+# このアプリの機能には
+・ユーザー新規登録・ログイン機能<br>
+・ログアウト機能<br>
+・目標作成機能<br>
+・目標編集機能<br>
+・目標削除機能<br>
+  が備わっています。
 
-|column  |type      |options                 |
-|name    |string    |null: false             |
-|deadline|date      |                        |
-|user_id |references|null: false, foreign_key|
+# URL
 
-## associations
+https://goalstep-app.onrender.com  (おそらく期限切れで使えない)
 
-belongs_to :user
-has_many :min_goals
+# テスト用アカウント
 
-## min_goalsテーブル
+basic認証
+ユーザー名 username
 
-|column    |type      |options                 |
-|name      |string    |null: false             |
-|deadline  |date      |                        |
-|check     |boolean   |null: false             |
-|importance|integer   |null: false             |
-|goal_id   |references|null: false, foreign_key|
+パスワード password
 
-## associations
+# 利用方法
 
-belongs_to :goal
+1.ユーザー新規登録して目標作成ページに飛ぶ。<br>
+2.達成したい目標を記入する、その目標のために必要な行動も記入する。(AIに相談してすべき行動を聞くことも可)<br>
+3.ホームページで自身の目標を確認できる。<br>
+4.目標の詳細に飛ぶことができ、詳細ページで目標の削除、編集。達成できた行動にチェックを入れることができる。<br>
 
+# アプリケーションを開発した背景
+
+目標を明確にできず、うやむやなまま時間だけが過ぎてしまうことが多かったので、目標をはっきりとさせまとめることで、目標を達成しやすくなるように作ったアプリです。
+
+# 洗い出した要件
+
+https://docs.google.com/spreadsheets/d/10ZwVzPKf_CLvA8BzBOMVhkiA5VYJAkBYTun0UtS5c1E/edit?gid=2072673197#gid=2072673197
+
+# 実装した機能についての画像やGIFおよびその説明
+未ログイン時のホームページ
+
+新規登録画面
+
+ログイン画面
+
+# 実装予定の機能
+
+目標一覧ページのデザインの最良化、目標の進行度での組み分けなどを予定しています。
+
+# DB設計
+
+![alt text](image.png)
+
+# 画面遷移図
+
+![alt text](image-2.png)
+
+# 開発環境
+
+Ruby
+Javascript
+rails
+Groq API
+Github
+Render
+
+# 工夫したポイント
+
+・時限をなしでも設定できるようにした所。<br>
+・優先度を星にして、わかりやすく見れるようにした所。<br>
+・色使い<br>
