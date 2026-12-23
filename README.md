@@ -40,12 +40,28 @@ basic認証
 
 https://docs.google.com/spreadsheets/d/10ZwVzPKf_CLvA8BzBOMVhkiA5VYJAkBYTun0UtS5c1E/edit?gid=2072673197#gid=2072673197
 
-# 実装した機能についての画像やGIFおよびその説明
-未ログイン時のホームページ
+# 実装した機能の画像
 
-新規登録画面
+未ログイン時のホームページ<br>
+https://gyazo.com/6bd7ad0ea96aa79d33c9956843a043ae<br>
+新規登録画面<br>
+https://gyazo.com/2f63a3eec1d99df56244341d161989a3<br>
+https://gyazo.com/af9bb300d1b3dc5ec8fcf6d3d2eced15<br>
+ログイン画面<br>
+https://gyazo.com/9c66a6eee43774e77a00d05ac5b1a718<br>
+https://gyazo.com/0442ec8f38ca10e2c1ec78f40d31719e<br>
+目標作成画面<br>
+https://gyazo.com/d5e5bdbf239d8d52f8117063541d1af4<br>
+https://gyazo.com/3a33138b8fcfa9a78f69cd888b94014c<br>
+ログイン後のホームページ<br>
+https://gyazo.com/fd44a919cafbf409185ee38103222e49<br>
+https://gyazo.com/63ab8edb3df40bb0ab47ac25a5f81892<br>
+目標詳細ページ<br>
+https://gyazo.com/73bb9833b6f4fb859a71ace735483567<br>
+目標編集ページ<br>
+https://gyazo.com/bec1c85a78eb99a58b9e6d30dc32aa6f<br>
+https://gyazo.com/0a63a9747b03db1c608701681ea33be2<br>
 
-ログイン画面
 
 # 実装予定の機能
 
