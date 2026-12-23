@@ -14,6 +14,24 @@
   box-shadow: 0 8px 20px rgba(22, 63, 38, 0.1);
 }
 
+.user_show{
+  background-color: #286047;
+  color: black;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 20px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.user_show:hover{
+  background-color: #1e4a37;
+  transform: translateY(-2px);
+}
+
+
 .signup-heading {
   margin-bottom: 32px;
   text-align: left;

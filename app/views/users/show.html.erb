@@ -1,0 +1,19 @@
+<ul class="user_page_ul">
+
+<h1>ユーザー情報</h1>
+
+  <li>
+    <div class="user_nickname">nickname:<%= @user.nickname %></div>
+    </li>
+  <li>
+    <div class="user_email">email:<%= @user.email %></div>
+  <li>
+
+<li>
+<%= button_to "アカウントを削除する",
+    user_registration_path,
+    class: :user_delete,
+    method: :delete,
+    data: { turbo_confirm: "本当にアカウントを削除しますか？" } %>
+  </li>
+</ul>

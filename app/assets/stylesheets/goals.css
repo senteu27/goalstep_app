@@ -86,7 +86,7 @@
 }
 
       .signed_up,.login,.logout{
-        background-color: #286047;
+  background-color: #286047;
   color: white;
   padding: 12px 24px;
   border: none;

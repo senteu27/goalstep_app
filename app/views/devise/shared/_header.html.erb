@@ -24,5 +24,10 @@
         </li>
         <% end %>
     <% end %>
+    <% if user_signed_in? %>
+    <li>
+      <%= link_to current_user.nickname, user_path(current_user), class:"user_show" %>
+    </li>
+    <% end %>
     </ul>
     </header>
